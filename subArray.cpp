@@ -15,7 +15,7 @@ int maxSum(int *arr,int size) { //creating the function
     return result;
 }
 int main() {
-    int array[]={1,12,4,-9,-9,0,8,7,-2,7};
+    int array[]={1,12,4,-9,-9,0,8,7,7};
     int size=sizeof(array)/4;
     cout << maxSum(array,size);
 }
